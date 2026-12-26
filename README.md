@@ -1,2 +1,0 @@
-# Deltas
-Scrip roblox
